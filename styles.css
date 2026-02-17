@@ -280,16 +280,10 @@ body {
   max-width: 480px;
 }
 
-/* ===============================
-   ENTERPRISE SECTION
-================================= */
-
 .enterprise {
   background: linear-gradient(to bottom, #0b0f14, #0a0e13);
   padding: 140px 0;
 }
-
-/* HEADER LAYOUT */
 
 .enterprise-header {
   display: flex;
@@ -331,8 +325,6 @@ body {
   white-space: nowrap;
 }
 
-/* FEATURE GRID */
-
 .enterprise-features {
   margin-top: 80px;
   display: grid;
@@ -350,15 +342,12 @@ body {
   line-height: 1.6;
 }
 
-/* Placeholder icon style */
 .feature-icon {
   width: 32px;
   height: 32px;
   background: #22c55e;
   border-radius: 8px;
 }
-
-/* CUSTOMER STORY CARD */
 
 .enterprise-story {
   margin-top: 100px;
@@ -372,7 +361,6 @@ body {
   display: block;
 }
 
-/* Overlay gradient */
 .enterprise-story::after {
   content: "";
   position: absolute;
@@ -383,8 +371,6 @@ body {
     rgba(0, 0, 0, 0.3)
   );
 }
-
-/* Story Content */
 
 .story-content {
   position: absolute;
